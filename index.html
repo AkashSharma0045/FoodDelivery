@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieDelight</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>FoodieDelight</span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#restaurants" class="nav-link">Restaurants</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#offers" class="nav-link">Offers</a>
+                <a href="#cart" class="nav-link cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="btn btn-primary">Sign In</button>
+            </div>
+            
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Delicious food delivered to your doorstep</h1>
+            <p>Order from your favorite restaurants and get it delivered in minutes</p>
+            <div class="search-box">
+                <input type="text" placeholder="Enter your delivery address...">
+                <button class="btn btn-primary">
+                    <i class="fas fa-search"></i> Find Food
+                </button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Delicious Food">
+        </div>
+    </section>
+
+    <section class="categories" id="categories">
+        <h2>Popular Categories</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-icon pizza">
+                    <i class="fas fa-pizza-slice"></i>
+                </div>
+                <h3>Pizza</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon burger">
+                    <i class="fas fa-hamburger"></i>
+                </div>
+                <h3>Burgers</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon sushi">
+                    <i class="fas fa-fish"></i>
+                </div>
+                <h3>Sushi</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon dessert">
+                    <i class="fas fa-ice-cream"></i>
+                </div>
+                <h3>Desserts</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon healthy">
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+                <h3>Healthy</h3>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="restaurants" id="restaurants">
+        <h2>Top Restaurants Near You</h2>
+        <div class="restaurants-grid" id="restaurantsGrid">
+           
+        </div>
+    </section>
+
+    
+    <section class="food-items">
+        <h2>Popular Dishes</h2>
+        <div class="food-grid" id="foodGrid">
+            
+        </div>
+    </section>
+
+  
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+               
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-price">0.00Rs</span>
+                </div>
+                <button class="btn btn-primary checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+   
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FoodieDelight</h3>
+                <p>Delivering happiness since 2026</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a> 
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-phone"></i> +91 9999555665</p>
+                <p><i class="fas fa-envelope"></i> support@foodiedelight.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FoodieDelight. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
