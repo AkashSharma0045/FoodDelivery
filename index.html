@@ -1,158 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FoodieDelight</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crave — Food Menu</title>
+  <meta name="description" content="Explore a fresh, handcrafted food menu at Crave.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <i class="fas fa-utensils"></i>
-                <span>FoodieDelight</span>
-            </div>
-            
-            <div class="nav-links">
-                <a href="#" class="nav-link active">Home</a>
-                <a href="#restaurants" class="nav-link">Restaurants</a>
-                <a href="#categories" class="nav-link">Categories</a>
-                <a href="#offers" class="nav-link">Offers</a>
-                <a href="#cart" class="nav-link cart-icon">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span class="cart-count">0</span>
-                </a>
-                <button class="btn btn-primary">Sign In</button>
-            </div>
-            
-            <button class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Crave home">
+      <span class="brand-mark">C</span>
+      <span>Crave</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#locations">Locations</a>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.1a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L20.5 8H7"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span>Cart</span>
+        <b id="cartCount">0</b>
+      </button>
     </nav>
+  </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Delicious food delivered to your doorstep</h1>
-            <p>Order from your favorite restaurants and get it delivered in minutes</p>
-            <div class="search-box">
-                <input type="text" placeholder="Enter your delivery address...">
-                <button class="btn btn-primary">
-                    <i class="fas fa-search"></i> Find Food
-                </button>
-            </div>
-        </div>
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Delicious Food">
-        </div>
+  <main>
+    <section class="hero" id="menu">
+      <div class="hero-copy">
+        <p class="eyebrow">FRESH • LOCAL • DELICIOUS</p>
+        <h1>Good food,<br><em>made for you.</em></h1>
+        <p class="hero-description">Thoughtfully prepared dishes using the freshest ingredients, served with a little extra love.</p>
+      </div>
+      <div class="hero-image" role="img" aria-label="A colorful bowl of fresh pasta">
+        <span class="hero-badge"><strong>Made</strong> fresh daily</span>
+      </div>
     </section>
 
-    <section class="categories" id="categories">
-        <h2>Popular Categories</h2>
-        <div class="categories-grid">
-            <div class="category-card">
-                <div class="category-icon pizza">
-                    <i class="fas fa-pizza-slice"></i>
-                </div>
-                <h3>Pizza</h3>
-            </div>
-            <div class="category-card">
-                <div class="category-icon burger">
-                    <i class="fas fa-hamburger"></i>
-                </div>
-                <h3>Burgers</h3>
-            </div>
-            <div class="category-card">
-                <div class="category-icon sushi">
-                    <i class="fas fa-fish"></i>
-                </div>
-                <h3>Sushi</h3>
-            </div>
-            <div class="category-card">
-                <div class="category-icon dessert">
-                    <i class="fas fa-ice-cream"></i>
-                </div>
-                <h3>Desserts</h3>
-            </div>
-            <div class="category-card">
-                <div class="category-icon healthy">
-                    <i class="fas fa-apple-alt"></i>
-                </div>
-                <h3>Healthy</h3>
-            </div>
+    <section class="menu-section">
+      <div class="menu-heading">
+        <div>
+          <p class="eyebrow">EXPLORE OUR MENU</p>
+          <h2>Something for every craving</h2>
         </div>
+        <div class="filters" role="group" aria-label="Filter menu">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="breakfast" type="button">Breakfast</button>
+          <button class="filter" data-filter="mains" type="button">Mains</button>
+          <button class="filter" data-filter="sides" type="button">Sides</button>
+          <button class="filter" data-filter="drinks" type="button">Drinks</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="breakfast">
+          <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=85')">
+            <span class="tag">Popular</span>
+          </div>
+          <div class="card-content">
+            <div class="card-title"><h3>Garden Avocado Toast</h3><strong>$12</strong></div>
+            <p>Sourdough, smashed avocado, cherry tomatoes, feta & herbs</p>
+            <button class="add-button" type="button" data-name="Garden Avocado Toast" data-price="12"><span>+</span> Add to cart</button>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="mains">
+          <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85')"></div>
+          <div class="card-content">
+            <div class="card-title"><h3>Truffle Mushroom Pasta</h3><strong>$18</strong></div>
+            <p>Fresh tagliatelle, wild mushrooms, cream, truffle & parmesan</p>
+            <button class="add-button" type="button" data-name="Truffle Mushroom Pasta" data-price="18"><span>+</span> Add to cart</button>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="mains">
+          <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85')">
+            <span class="tag green">Chef's pick</span>
+          </div>
+          <div class="card-content">
+            <div class="card-title"><h3>Harvest Grain Bowl</h3><strong>$15</strong></div>
+            <p>Quinoa, roasted vegetables, chickpeas, greens & tahini</p>
+            <button class="add-button" type="button" data-name="Harvest Grain Bowl" data-price="15"><span>+</span> Add to cart</button>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="breakfast">
+          <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85')"></div>
+          <div class="card-content">
+            <div class="card-title"><h3>Berry Bliss Pancakes</h3><strong>$14</strong></div>
+            <p>Fluffy pancakes, fresh berries, maple syrup & whipped cream</p>
+            <button class="add-button" type="button" data-name="Berry Bliss Pancakes" data-price="14"><span>+</span> Add to cart</button>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sides">
+          <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85')"></div>
+          <div class="card-content">
+            <div class="card-title"><h3>Crispy Herb Fries</h3><strong>$8</strong></div>
+            <p>Golden fries, rosemary salt, garlic aioli & house ketchup</p>
+            <button class="add-button" type="button" data-name="Crispy Herb Fries" data-price="8"><span>+</span> Add to cart</button>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks">
+          <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85')"></div>
+          <div class="card-content">
+            <div class="card-title"><h3>Peach Iced Tea</h3><strong>$6</strong></div>
+            <p>Fresh brewed tea, peach, mint & a splash of lemon</p>
+            <button class="add-button" type="button" data-name="Peach Iced Tea" data-price="6"><span>+</span> Add to cart</button>
+          </div>
+        </article>
+      </div>
     </section>
+  </main>
 
-    
-    <section class="restaurants" id="restaurants">
-        <h2>Top Restaurants Near You</h2>
-        <div class="restaurants-grid" id="restaurantsGrid">
-           
-        </div>
-    </section>
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header"><h2>Your Cart</h2><button id="closeCart" type="button" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-footer"><div><span>Total</span><strong id="cartTotal">$0</strong></div><button type="button">Checkout</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
 
-    
-    <section class="food-items">
-        <h2>Popular Dishes</h2>
-        <div class="food-grid" id="foodGrid">
-            
-        </div>
-    </section>
-
-  
-    <div class="cart-modal" id="cartModal">
-        <div class="cart-content">
-            <div class="cart-header">
-                <h3>Your Cart</h3>
-                <button class="close-cart">&times;</button>
-            </div>
-            <div class="cart-items" id="cartItems">
-               
-                <p class="empty-cart">Your cart is empty</p>
-            </div>
-            <div class="cart-footer">
-                <div class="cart-total">
-                    <span>Total:</span>
-                    <span class="total-price">0.00Rs</span>
-                </div>
-                <button class="btn btn-primary checkout-btn">Checkout</button>
-            </div>
-        </div>
-    </div>
-
-   
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>FoodieDelight</h3>
-                <p>Delivering happiness since 2026</p>
-                <div class="social-icons">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a> 
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                </div>
-            </div>
-            <div class="footer-section">
-                <h4>Quick Links</h4>
-                <a href="#">About Us</a>
-                <a href="#">Contact</a>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-            </div>
-            <div class="footer-section">
-                <h4>Contact Us</h4>
-                <p><i class="fas fa-phone"></i> +91 9999555665</p>
-                <p><i class="fas fa-envelope"></i> support@foodiedelight.com</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 FoodieDelight. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
